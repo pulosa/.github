@@ -24,7 +24,7 @@ Salons, lash and brow techs, nail techs, aesthetics clinics, hair salons, barber
 
 ## Pricing
 
-One monthly price with no commission on bookings: Lite £24, Solo £59, Team £129, Group £249 a month. Every plan starts with a 14-day free trial, no card needed. See [pulosa.com/pricing](https://www.pulosa.com/pricing).
+One monthly price with no commission on bookings: Lite £24, Solo £49 (up to 3 people), Team £99, Group £249 a month. Every plan starts with a 14-day free trial, no card needed. See [pulosa.com/pricing](https://www.pulosa.com/pricing).
 
 ## Find us
 
